@@ -1,5 +1,5 @@
 <div align="center">
-  <h2>🙏 Special Thanks to Ultralytics 🙏</h2>
+  <h2>Special Thanks to Ultralytics</h2>
   <p>
     <a href="https://github.com/ultralytics/ultralytics" target="_blank">
       <img src="https://raw.githubusercontent.com/ultralytics/assets/main/yolov8/banner-yolov8.png" width="80%" alt="Ultralytics YOLO banner">
